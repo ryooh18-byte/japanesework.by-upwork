@@ -40,3 +40,7 @@
   :lang(ja):is(p, li, dd, figcaption, summary) { word-break: auto-phrase; }
   pre, code, :lang(en) { word-break: normal; }
 }
+
+/* Unified profile labels and entry guidance. */
+.profile-fields>div{grid-template-columns:minmax(110px,1fr) 2fr}.profile-fields dt span{display:block;font-size:.875rem;font-weight:500;overflow-wrap:anywhere;line-height:1.5;margin-bottom:3px}.profile-fields dd{align-self:center}.details-body.keywords{margin-top:0;border-top:0}.details-body.keywords .keyword:first-child{padding-top:0}.details-body.keywords .keyword:last-child{border-bottom:0;padding-bottom:0}
+@media(max-width:700px){.profile-fields>div{grid-template-columns:minmax(90px,1fr) 1.6fr;gap:14px}.profile-fields dt{min-width:0}}
